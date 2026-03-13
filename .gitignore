@@ -1,0 +1,15 @@
+# standard python ignore
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Depending on your preference or the assignment instructions, you may want to ignore large datasets
+# For GitHub, files > 100MB are blocked. These are < 50MB, but can optionally be ignored.
+# historical_data.csv
+# fear_greed_index.csv
+
+# generated log files
+metrics.txt
+metrics_clean.txt
+analysis_report.txt

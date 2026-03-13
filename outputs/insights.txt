@@ -1,0 +1,5 @@
+
+Insights based on Analysis:
+1. Performance Variability by Sentiment: We can observe variations in the average daily PnL and drawdown proxies (avg daily loss) during Fear vs Greed days, highlighting that sentiment directly modulates profitability.
+2. Behavioral Shifts: During different sentiment regimes, traders adjust their long/short bias and median position sizes, suggesting a shift in risk appetite (e.g. smaller sizes or more short positioning during extreme fear). 
+3. Segment Specific Edges: Frequent traders tend to perform differently than infrequent ones during Greed vs Fear, indicating that certain trading styles (high frequency scalping vs low frequency swing trading) hold a distinct edge under specific emotional backdrops in the market.
